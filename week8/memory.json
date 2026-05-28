@@ -16,5 +16,14 @@
     },
     "estimate": 930.8824204895075,
     "discount": 225.88242048950747
+  },
+  {
+    "deal": {
+      "product_description": "Open-box Apple MacBook Air M4 15\" (2025) in Sky Blue features the Apple M4 10-core CPU, 16GB RAM, and a 512GB SSD driving a 15.3\" 2880\u00d71864 Retina display. It's a thin, light laptop for everyday productivity and creative tasks with modern macOS features, offered in open-box condition with a 1-year Allstate warranty.",
+      "price": 999.0,
+      "url": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Air-M4-15-Laptop-2025/498903.html?iref=rss-c39"
+    },
+    "estimate": 1114.3346740722657,
+    "discount": 115.33467407226567
   }
 ]
