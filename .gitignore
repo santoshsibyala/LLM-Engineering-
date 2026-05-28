@@ -1,3 +1,26 @@
+# Vector DBs / Chroma (binary, large, regeneratable from ingest scripts)
+*.sqlite3
+*.sqlite3-journal
+**/chroma/
+**/chromadb/
+**/vector_db/
+**/issues_db/
+**/preprocessed_db/
+**/products_vectorstore/
+**/dynamic_vector_db/
+
+# Model artifacts / fine-tune outputs
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+
+# Backup of pre-cleanup git history (delete after confirming push)
+.git.backup/
+
 # Github's default gitignore for Python
 
 # Byte-compiled / optimized / DLL files
